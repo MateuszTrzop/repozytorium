@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  transition: 0.5s;
+  font-family: "Courier New", Courier, monospace;
+}
+
+header {
+  height: 550px;
+  background-image: url(najdrozszy-samochod-swiata-te-samochody-kosztuja-grube-miliony-skad-te-ceny.jpeg);
+  background-repeat: repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+}
+header div.menu {
+  background-color: transparent;
+  border-bottom: 3px solid white;
+  color: white;
+  margin: 15 20px;
+  text-align: center;
+  font-size: 30px;
+}
+
+div.menu ul li {
+  list-style: none;
+  text-align: center;
+  display: inline-block;
+  font-size: 50px;
+  padding: 13px;
+}
+div.menu a {
+  text-decoration: none;
+  color: white;
+  font-size: 25px;
+}
+li:hover {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+header h2 {
+  color: white;
+  text-align: center;
+  font-size: 40px;
+  margin: 50px;
+}
+main {
+  display: flex;
+}
+
+main img {
+border-radius: 25%;
+  height: 55vh;
+  padding: 50px;
+  float:left;
+   margin:6px" 
+}
+main p.opis{
+    
+      padding: 50px;
+      font-size: 30px;
+
+    
+      
+}
+main div{
+    width: 50%;
+}
+
+main p{
+    text-align: center;
+    font-size: 30px;
+}
+footer {
+  background-color: grey;
+  height: 100px;
+}
+footer h4 {
+  text-align: center;
+}
+button{
+    height: 100px;
+    width: 200px;
+background-color: black;
+color: white;
+text-transform: uppercase;
+padding: 10px;
+margin: 50px 40%;
+font-size: 30px;
+
+
+
+
+}
+button:hover{
+        background-color: rgb(47, 234, 47);
+        color: black;
+
+        
+}
+@media only screen and (max-width: 800px) {
+div p.opis{
+    text-align: justify;
+}
+  *{
+    font-size: 15px;
+    flex-wrap: wrap;
+
+  }
+ main img{
+    height: 40vh;
+  }
+  button{
+    margin: 50px 70%;
+  }
+  img{
+    margin: 10px 30%;
+  }
+  div p{
+    text-align: center;
+  }
+}
